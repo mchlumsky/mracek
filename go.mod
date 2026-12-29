@@ -3,7 +3,7 @@ module github.com/mchlumsky/mracek
 go 1.27
 
 require (
-	dario.cat/mergo v1.0.2
+	dario.cat/mergo v1.1.0
 	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/google/go-cmp v0.7.0
 	github.com/gophercloud/gophercloud v1.14.1
